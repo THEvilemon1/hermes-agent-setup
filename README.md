@@ -59,3 +59,7 @@ Examples: [examples/tasks.example.md](examples/tasks.example.md) and
 - `.env` (API key, bot token), Google OAuth files: they stay on the server only.
 - `state.db` (chat history), `memories/` (MEMORY.md, USER.md), and my real task and watch lists.
 - The server address and my location.
+
+## License
+
+[MIT](LICENSE). Hermes Agent itself is a separate project by Nous Research with its own license.
