@@ -1,0 +1,17 @@
+# Never commit secrets or personal data
+.env*
+*token*
+*secret*
+*cred*
+*.pem
+*.key
+state.db*
+memories/
+notes/
+watch-state/
+backups/
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
